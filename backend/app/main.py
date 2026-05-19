@@ -10,6 +10,8 @@ from app.core.config import settings
 from app.db.mongodb import init_db
 from app.utils.response import error_response
 
+import utils.transport
+import utils.session
 app = FastAPI(
     title=settings.APP_NAME,
     version="0.1.0",
